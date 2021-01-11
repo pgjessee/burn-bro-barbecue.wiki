@@ -18,6 +18,6 @@ Endpoints for the `Users` resource:
 Endpoints for the `Employees` resource:
 - Enter a new Employee in the system - `POST /api/employees`
 - View all Employees Active and Inactive - `GET /api/employees`
-- Display profile for Employee `GET /api/employees/:id`
-- Update Employee permissions and profile `PUT /api/employees/:id`
+- Display profile for Employee - `GET /api/employees/:id`
+- Update Employee permissions and profile - `PUT /api/employees/:id`
 
