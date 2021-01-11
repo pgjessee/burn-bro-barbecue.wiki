@@ -1,0 +1,2 @@
+## Splash
+- `/` -> Home page with minimalist design for incredible ease of use. Allows visitors to access buttons to start a new order, read reviews, Login as an existing user to track rewards, and Signup to be eligible for rewards.
